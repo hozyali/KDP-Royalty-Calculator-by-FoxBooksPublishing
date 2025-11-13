@@ -1,0 +1,5 @@
+{
+  "name": "KDP Royalty Calculator",
+  "description": "An application to calculate printing costs and royalties for books published on Amazon KDP, powered by AI.",
+  "requestFramePermissions": []
+}
